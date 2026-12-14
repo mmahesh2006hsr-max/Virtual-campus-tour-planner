@@ -1,0 +1,161 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Virtual Campus Tour Planner</title>
+
+    <!-- Leaflet Map CSS -->
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    >
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="header">
+
+        <h1>Virtual Campus Tour Planner</h1>
+
+        <p>Explore the Alliance University Campus, Anekal</p>
+
+    </header>
+
+
+    <!-- MAIN CONTENT -->
+    <main class="container">
+
+        <!-- LEFT SIDEBAR -->
+        <section class="sidebar">
+
+            <h2>Campus Locations</h2>
+
+            <!-- Search -->
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search campus locations..."
+            >
+
+            <!-- Category Filter -->
+            <select id="categoryFilter">
+
+                <option value="All">All Locations</option>
+
+                <option value="Academic">Academic</option>
+
+                <option value="Facilities">Facilities</option>
+
+                <option value="Sports">Sports</option>
+
+                <option value="Other">Other</option>
+
+            </select>
+
+
+            <!-- Location List -->
+            <div id="locationList"></div>
+
+
+            <hr>
+
+
+            <!-- ROUTE PLANNER -->
+            <h2>Plan Your Route</h2>
+
+            <label for="startLocation">
+                Starting Location
+            </label>
+
+            <select id="startLocation">
+
+                <option value="">Select Starting Location</option>
+
+            </select>
+
+
+            <label for="endLocation">
+                Destination
+            </label>
+
+            <select id="endLocation">
+
+                <option value="">Select Destination</option>
+
+            </select>
+
+
+            <!-- FIND ROUTE BUTTON -->
+            <button id="findRouteBtn">
+                Find Shortest Route
+            </button>
+
+
+            <!-- CLEAR ROUTE BUTTON -->
+            <button id="clearRouteBtn" class="clear-button">
+                Clear Route
+            </button>
+
+
+            <!-- ROUTE DETAILS -->
+            <div id="routeResult">
+
+                Select two locations to find the shortest route.
+
+            </div>
+
+        </section>
+
+
+        <!-- RIGHT MAP SECTION -->
+        <section class="map-section">
+
+            <div id="map"></div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            Virtual Campus Tour Planner |
+            Alliance University, Anekal |
+            Dijkstra Shortest Path Algorithm
+        </p>
+
+    </footer>
+
+
+    <!-- ================================= -->
+    <!-- JAVASCRIPT FILES -->
+    <!-- ================================= -->
+
+    <!-- 1. Leaflet Map Library -->
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+    <!-- 2. Campus Location Data -->
+    <script src="js/locations.js"></script>
+
+    <!-- 3. Dijkstra Algorithm -->
+    <script src="js/graph.js"></script>
+
+    <!-- 4. Main Application -->
+    <script src="js/app.js"></script>
+
+
+</body>
+</html>
