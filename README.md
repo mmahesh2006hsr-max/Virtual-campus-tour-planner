@@ -1,7 +1,7 @@
 # Virtual Campus Tour Planner
 
 A beginner-friendly mini project made with HTML, CSS and JavaScript. It runs in VS Code using the Live Server extension.
-file:///D:/chrome%20dowlnoads/Virtual_Campus_Tour_Planner_VSCode/virtual-campus-tour-planner/index.html
+///D:/chrome%20dowlnoads/Virtual_Campus_Tour_Planner_VSCode/virtual-campus-tour-planner/index.html
 ## Features
 - Interactive campus map using Leaflet and OpenStreetMap
 - Campus place markers with information popups
